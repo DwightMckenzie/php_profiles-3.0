@@ -1,0 +1,639 @@
+/* these below for indexing css*/
+/*******************************************************************************
+css index lvl 0
+*******************************************************************************/
+
+/*==============================================================================
+css index lvl 1
+==============================================================================*/
+
+/*------------------------------------------------------------------------------
+css index lvl 2
+------------------------------------------------------------------------------*/
+
+/* css index lvl 3
+------------------------------------------------------------------------------*/
+
+/* css index lvl 4 -----------------------------------------------------------*/
+
+/*******************************************************************************
+BEGIN Table Contents
+--------------------------------------------------------------------------------
+    * table contents
+    * @imports
+    * variables
+    * global
+        - header
+        - footer
+        - elements
+    * pages
+    * forms
+    * plugins
+    * keyframes
+    * media queries
+        - min > 200 < 414 
+            - global
+            - local
+        - min > 414
+            - global
+            - local
+        - min > 736
+            - global
+            - local
+        - min > 768
+            - global
+            - local
+        - min > 1024
+            - global
+            - local
+        - min > 1200
+            - global
+            - local
+--------------------------------------------------------------------------------
+END Table of Contents
+*******************************************************************************/
+
+/*==============================================================================
+imports
+==============================================================================*/
+
+/*==============================================================================
+Variables
+==============================================================================*/
+
+/*==============================================================================
+Site Wide - Static
+==============================================================================*/
+
+body {
+	background: #e9eaed;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: 'Open Sans Condensed', sans-serif, sans-serif;
+}
+
+body.login,
+body.user {
+	padding-top: 90px;
+}
+
+/* .container {}
+
+.wrapper {} */
+
+
+.alert {
+	padding: 10px;
+	margin-bottom: 20px;
+	border: 1px solid transparent;
+	border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==============================================================================
+Pages
+==============================================================================*/
+
+
+
+
+
+
+/*------------------------------------------------------------------------------
+User Profile
+------------------------------------------------------------------------------*/
+.avatar {
+	width: 145px;
+	height: 145px;
+	border-radius: 50%;
+	background: #f0f0f0;
+	margin: 0 auto;
+	overflow: hidden;
+}
+
+.avatar svg {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+
+
+
+
+
+
+
+/*------------------------------------------------------------------------------
+Public Profile
+------------------------------------------------------------------------------*/
+#header {
+	border: 1px solid #ddd;
+	margin-bottom: 20px;
+}
+
+.navbar {
+	border-radius: 0;
+	margin-bottom: 0;
+	border: none;
+	font-family: 'Open Sans Condensed', sans-serif, sans-serif;
+}
+
+.navbar>li>a {}
+
+
+
+.navbar-header {}
+
+.navbar-brand {
+	width: 160px;
+	height: 160px;
+	float: left;
+	padding: 0;
+	margin-top: -130px;
+	overflow: hidden;
+	border: 3px solid #eee;
+	margin-left: 15px;
+	background: #333;
+	text-align: center;
+	line-height: 160px;
+	color: #fff !important;
+	font-size: 2em;
+	-webkit-transition: all 0.3s ease-in-out;
+	-moz-transition: all 0.3s ease-in-out;
+	-o-transition: all 0.3s ease-in-out;
+	transition: all 0.3s ease-in-out;
+}
+
+
+/*  */
+.site-name {
+	color: #fff;
+	font-size: 2.4em;
+	float: left;
+	margin-top: -65px !important;
+	margin-left: 15px;
+	font-family: 'Open Sans Condensed', sans-serif, sans-serif;
+}
+
+.site-description {
+	color: #fff;
+	font-size: 1.3em;
+	float: left;
+	margin-top: -30px !important;
+	margin-left: 15px;
+}
+
+.main-menu {
+	position: absolute;
+	left: 190px;
+}
+
+.slider,
+.carousel {
+	max-height: 360px;
+	overflow: hidden;
+}
+
+.carousel-control .fa-angle-left,
+.carousel-control .fa-angle-right {
+	position: absolute;
+	top: 50%;
+	font-size: 2em;
+	z-index: 5;
+	display: inline-block;
+}
+
+.carousel-control {
+	background-color: transparent;
+	background-image: none !important;
+}
+
+.carousel-control:hover,
+.carousel-control:focus {
+	color: #fff;
+	text-decoration: none;
+	background-color: transparent !important;
+	background-image: none !important;
+	outline: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==============================================================================
+Forms (static)
+==============================================================================*/
+
+
+/* login form */
+.panel-login {
+	border-color: #ccc;
+	-webkit-box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.2);
+	-moz-box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.2);
+	box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.2);
+}
+
+.panel-login>.panel-heading {
+	color: #00415d;
+	background-color: #fff;
+	border-color: #fff;
+	text-align: center;
+}
+
+.panel-login>.panel-heading a {
+	text-decoration: none;
+	color: #666;
+	font-weight: bold;
+	font-size: 15px;
+	-webkit-transition: all 0.1s linear;
+	-moz-transition: all 0.1s linear;
+	transition: all 0.1s linear;
+}
+
+.panel-login>.panel-heading a.active {
+	color: #029f5b;
+	font-size: 18px;
+}
+
+.panel-login>.panel-heading hr {
+	margin-top: 10px;
+	margin-bottom: 0px;
+	clear: both;
+	border: 0;
+	height: 1px;
+	background-image: -webkit-linear-gradient(left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0));
+	background-image: -moz-linear-gradient(left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0));
+	background-image: -ms-linear-gradient(left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0));
+	background-image: -o-linear-gradient(left, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0));
+}
+
+.panel-login input[type="text"],
+.panel-login input[type="email"],
+.panel-login input[type="password"] {
+	height: 35px;
+	border: 1px solid #ddd;
+	font-size: 16px;
+	-webkit-transition: all 0.1s linear;
+	-moz-transition: all 0.1s linear;
+	transition: all 0.1s linear;
+}
+
+.panel-login input:hover,
+.panel-login input:focus {
+	outline: none;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-color: #ccc;
+}
+
+.btn-login {
+	background-color: #59B2E0;
+	outline: none;
+	color: #fff;
+	font-size: 14px;
+	height: auto;
+	font-weight: normal;
+	padding: 14px 0;
+	text-transform: uppercase;
+	border-color: #59B2E6;
+}
+
+.btn-login:hover,
+.btn-login:focus {
+	color: #fff;
+	background-color: #53A3CD;
+	border-color: #53A3CD;
+}
+
+.forgot-password {
+	text-decoration: underline;
+	color: #888;
+}
+
+.forgot-password:hover,
+.forgot-password:focus {
+	text-decoration: underline;
+	color: #666;
+}
+
+.btn-register {
+	background-color: #1CB94E;
+	outline: none;
+	color: #fff;
+	font-size: 14px;
+	height: auto;
+	font-weight: normal;
+	padding: 14px 0;
+	text-transform: uppercase;
+	border-color: #1CB94A;
+}
+
+.btn-register:hover,
+.btn-register:focus {
+	color: #fff;
+	background-color: #1CA347;
+	border-color: #1CA347;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==============================================================================
+Plugins
+==============================================================================*/
+
+/*==============================================================================
+Key Frames
+==============================================================================*/
+
+/*==============================================================================
+media queries
+==============================================================================*/
+
+/*------------------------------------------------------------------------------
+Phone (Portrait) > 200 < 414
+------------------------------------------------------------------------------*/
+@media screen and (min-width:200px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+/*------------------------------------------------------------------------------
+Phone (Portrait) >= 414
+------------------------------------------------------------------------------*/
+@media screen and (min-width:414px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+/*------------------------------------------------------------------------------
+Phone (Landscape) >= 736
+------------------------------------------------------------------------------*/
+@media screen and (min-width:736px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+/*------------------------------------------------------------------------------
+Tablet (Portrait) >= 768
+------------------------------------------------------------------------------*/
+@media screen and (min-width:768px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+/*------------------------------------------------------------------------------
+Tablet / Laptop >= 1024
+------------------------------------------------------------------------------*/
+@media screen and (min-width:1024px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+/*------------------------------------------------------------------------------ 
+Desktop >= 1200
+------------------------------------------------------------------------------*/
+@media screen and (min-width:1200px) {
+	/* Global
+    --------------------------------------------------------------------------*/
+	/* Local
+    --------------------------------------------------------------------------*/
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+	.navbar-brand {
+		max-width: 100px;
+		max-height: 100px;
+		float: left;
+		margin-top: -65px;
+		margin-left: 15px;
+		-webkit-transition: all 0.3s ease-in-out;
+		-moz-transition: all 0.3s ease-in-out;
+		-o-transition: all 0.3s ease-in-out;
+		transition: all 0.3s ease-in-out;
+	}
+
+	.navbar {
+		border-radius: 0;
+		margin-bottom: 0;
+		border: none;
+	}
+
+	.main-menu {
+		left: 0;
+		position: relative;
+	}
+
+
+}
+
+@media (max-width: 490px) {
+	.site-name {
+		color: #fff;
+		font-size: 1.5em;
+		float: left;
+		line-height: 20px;
+		margin-top: -100px !important;
+		margin-left: 125px;
+	}
+
+	.site-description {
+		color: #fff;
+		font-size: 1.3em;
+		float: left;
+		margin-top: -80px !important;
+		margin-left: 125px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @import url(https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,400,700); */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

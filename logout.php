@@ -4,6 +4,8 @@
    */
   require_once "classes/Session.php";
 
-  Session::destroySession();
+  Session::startSession();
 
+  Session::destroySession();
+  
 ?>

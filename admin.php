@@ -160,31 +160,36 @@
     <?php endif; ?>
 </div>
 
-<!-- SECTION: posts -->
-<div class="container">
-    <div class="row">
-        <div class="col-md-12">
-        <!-- existing profile section stays here -->
-        <?php
-            $me = (int) Session::get('user_id');
-            require_once "includes/my-posts.php";
-        ?>
-        <!-- existing footer / other sections stay here -->
-        </div>
-    </div>
-</div>
-
 <!-- SECTION: User list -->
 <div class="container user-list">
 
     <div class="row">
         <div class="col-md-6">
-            <h2>Users:</h2>
+            <h2>Profiles</h2>
         </div>
         <div class="col-md-6">
             <button type="button" class="btn btn-sm btn-primary pull-right" data-modal="addUser">Add Profile</button>
         </div>
     </div>
+</div>
+
+<!-- SECTION: message -->
+<div class="container">
+    <?php if ($msg = Session::getFlash('success')): ?>
+        <!-- <div class="alert alert-success alert-dismissible" role="alert"> -->
+        <div class="alert alert-success" role="alert">
+            <button type="button" class="close" data-dismiss="alert" aria-label="Close">&times;</button>
+            <p><?= e($msg) ?></p>
+        </div>
+    <?php endif; ?>
+    <?php if ($msg = Session::getFlash('error')): ?>
+        <!-- <div class="alert alert-danger alert-dismissible" role="alert"> -->
+        <div class="alert alert-danger" role="alert">
+            <button type="button" class="close" data-dismiss="alert" aria-label="Close">&times;</button>
+            <p><?= e($msg) ?></p>
+        </div>
+    <?php endif; ?>
+</div>
 
     <div class="row">
         <div class="col-md-12">
@@ -192,10 +197,10 @@
                 <table class="table table-sm table-bordered">
                     <thead>
                         <tr>
-                            <!-- <th>Firstname</th>
-                            <th>Lastname</th> -->
-                            <th>Username</th>
+                            <th>Firstname</th>
+                            <th>Lastname</th>
                             <th>Email</th>
+                            <th>Username</th>
                             <th>Role</th>
                             <th>Action</th>
                         </tr>
@@ -209,10 +214,10 @@
                     <tbody>
                         <?php while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) : ?>
                             <tr id="<?= e($row['id']) ?>">
-                                <!-- <td data-user="userFirstname"><= e($row['firstname']) ?></td>
-                                <td data-user="userLastname"><= e($row['lastname']) ?></td> -->
-                                <td data-user="userUsername"><?= e($row['username']) ?></td>
+                                <td data-user="userFirstname"><?= e($row['firstname']) ?></td>
+                                <td data-user="userLastname"><?= e($row['lastname']) ?></td>
                                 <td data-user="userEmail"><?= e($row['email']) ?></td>
+                                <td data-user="userUsername"><?= e($row['username']) ?></td>
                                 <td data-user="userRole"><?= e($row['role']) ?></td>
                                 <td>
                                     <button type="button" class="btn btn-sm" data-modal="editUser"><i class="fa fa-pencil" aria-hidden="true"></i></button>

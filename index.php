@@ -1,36 +1,53 @@
 <?php
-    $pg_title = 'Home Page';
-    $pg_class = 'home';
-    $pg_desc = 'land here for the moment';
-    $pg_keywords = 'login, signin, create account';
+  $pg_title = 'Home Page';
+  $pg_class = 'home';
+  $pg_desc = 'land here for the moment';
+  $pg_keywords = 'login, signin, create account';
 
-    require_once 'includes/header.php';
-    // require_once 'includes/config.php';
-    // require_once ('/login.php');
-    // include ('session.php');
-    // $error = "";
+
+  // require_once "classes/User.php";
+  require_once 'classes/Session.php';
+
+  // Session::startSession();
+
+  Session::isLoggedIn();
+
+
+
+
+
+  // require_once 'includes/config.php';
+  // require_once ('/login.php');
+  // include ('session.php');
+  // $error = "";
+  
+  // $user = User::userVariables($conn, Session::get('userLoggedIn'));
+
+  // if($user) {
+  //   echo 'false';
+  // } else {
+  //   echo 'false';
+
+  //   header("Loaction: ../index.php");
+
+  // }
+
+  require_once 'includes/header.php';
+  require_once 'includes/nav.php';
+
 ?>
-<!-- <div id="main">
-    <h4>PHP Login Session Example</h4>
-    <div id="login">
-        <h4>Login Form</h4>
-        <form action="" method="post">
-            <label>UserName: </label>
-            <input id="name" name="username" placeholder="username" type="text">
-            <label>Password: </label>
-            <input id="password" name="password" placeholder="**********" type="password" autocomplete="">
-            <input name="submit" type="submit" value="Login">
-            <span><php echo $error; ?></span>
-        </form>
-    </div>
-</div> -->
 
-	<div class="row">
-		<div class="col-md-6 col-md-offset-3">
-			<a href="login.php" target="_self">Login</a>
-		</div>
+<div class="container">
+  <?php 
+  
+    echo Session::sessionStatus();
+    
+  ?> 
+
+  <div class="page-header">
+		<h1>Welcome to profiles
+		<h2>Sample app showing different profile levels.</h2>
 	</div>
+</div><!-- end .container -->
 
 <?php require_once 'includes/footer.php' ?>
-<script src="assets/js/loginForm.js" type="text/javascript"></script>
-

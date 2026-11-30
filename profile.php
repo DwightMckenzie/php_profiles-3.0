@@ -12,7 +12,7 @@
 	$pg_keywords = 'User, profile';
 
 	$userName = trim($_GET['username'] ?? '');
-	$user     = $userName !== '' ? User::userVariables($conn, $userName) : false;
+	$user     = $userName !== '' ? User::userVariables($conn, $userName, $avatar, $jumbortron) : false;
 
 	if (!$user) {
 			http_response_code(404);
@@ -28,7 +28,7 @@
 			"SELECT p.id, p.title, p.body, p.created_at, u.username AS author
 			FROM posts p
 			JOIN users u ON u.id = p.author_id
-			WHERE p.user_id = :uid
+			WHERE p.user_id = :uid AND p.visible = 1
 			ORDER BY p.created_at DESC"
 	);
 	$stmt->execute([':uid' => (int) $user['id']]);
@@ -37,43 +37,15 @@
 	require_once "includes/header.php";
 ?>
 
-
-
-
-
 <div class="container">
 	<div class="row">
 		<div class="col-md-12">
 			<header id="header">
-
-				<?php if (!empty($user['jumbotron'])): ?>
-					<div class="profile-jumbotron" style="background-image:url('uploads/jumbotrons/<?= e($user['jumbotron']) ?>')"></div>
-				<?php endif; ?>
-
-				<!--
-				<div class="slider">
-					<div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
-						<!-- Wrapper for slides --
-						<div class="carousel-inner" role="listbox">
-								<div class="item active">
-										<img src="https://placehold.co/1200x400">
-								</div>
-								<div class="item">
-										<img src="https://placehold.co/1200x400">
-										<!-- <img src="http://placehold.it/1200x400/20BFA9/ffffff&text=CLEAN %26 SMART"> --
-								</div>
-						</div>
-						<!-- Controls --
-						<a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
-								<span class="fa fa-angle-left" aria-hidden="true"></span>
-								<span class="sr-only">Previous</span>
-						</a>
-						<a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
-								<span class="fa fa-angle-right" aria-hidden="true"></span>
-								<span class="sr-only">Next</span>
-						</a>
-					</div>
-				</div><!--slider-->
+				<div class="page-header">
+					<?php if (!empty($user['jumbotron'])): ?>
+						<div class="profile-jumbotron" style="background-image:url('uploads/jumbotrons/<?= e($user['jumbotron']) ?>')"></div>
+					<?php endif; ?>
+				</div>
 
 				<nav class="navbar navbar-default">
 					<!-- Brand and toggle get grouped for better mobile display -->
@@ -112,28 +84,39 @@
 							</ul>-->
 					</div><!-- /.navbar-collapse -->
 				</nav>
+
 			</header><!--/#HEADER-->
+
 		</div>
 	</div>
 	<!-- content -->
 	<div class="row">
 		<div class="col-md-9">
-			<strong>First Name:</strong> <?= e($user['firstname']) ?><br>
-			<strong>Last Name:</strong> <?= e($user['lastname']) ?><br>
-			<strong>Email:</strong> <?= e($user['email']) ?><br>
+			<div class="row">
+				<div class="col-md-12">
+					<strong>First Name:</strong> <?= e($user['firstname']) ?><br>
+					<strong>Last Name:</strong> <?= e($user['lastname']) ?><br>
+					<strong>Email:</strong> <?= e($user['email']) ?><br>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12">
 
-			<h3>Posts</h3>
-			<?php if (empty($posts)): ?>
-					<p>No posts yet.</p>
-			<?php endif; ?>
-			<?php foreach ($posts as $post): ?>
+					<h3>Posts</h3>
+					<?php if (empty($posts)): ?>
+						<p>No posts yet.</p>
+					<?php endif; ?>
+					<?php foreach ($posts as $post): ?>
 					<article class="post">
-							<h4><?= e($post['title']) ?></h4>
-							<p class="text-muted"><?= e($post['author']) ?> · <?= e($post['created_at']) ?></p>
-							<p><?= nl2br(e($post['body'])) ?></p>
+						<h4><?= e($post['title']) ?></h4>
+						<p class="text-muted"><?= e($post['author']) ?> · <?= e($post['created_at']) ?></p>
+						<p><?= nl2br(e($post['body'])) ?></p>
 					</article>
-			<?php endforeach; ?>
-
+					<?php endforeach; ?>
+				
+				</div>
+			</div>
+						
 		</div>
 		<div class="col-md-3">
 			<h4>Other Users</h4>

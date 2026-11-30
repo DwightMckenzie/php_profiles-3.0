@@ -171,6 +171,25 @@
             <button type="button" class="btn btn-sm btn-primary pull-right" data-modal="addUser">Add Profile</button>
         </div>
     </div>
+</div>
+
+<!-- SECTION: message -->
+<div class="container">
+    <?php if ($msg = Session::getFlash('success')): ?>
+        <!-- <div class="alert alert-success alert-dismissible" role="alert"> -->
+        <div class="alert alert-success" role="alert">
+            <button type="button" class="close" data-dismiss="alert" aria-label="Close">&times;</button>
+            <p><?= e($msg) ?></p>
+        </div>
+    <?php endif; ?>
+    <?php if ($msg = Session::getFlash('error')): ?>
+        <!-- <div class="alert alert-danger alert-dismissible" role="alert"> -->
+        <div class="alert alert-danger" role="alert">
+            <button type="button" class="close" data-dismiss="alert" aria-label="Close">&times;</button>
+            <p><?= e($msg) ?></p>
+        </div>
+    <?php endif; ?>
+</div>
 
     <div class="row">
         <div class="col-md-12">

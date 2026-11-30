@@ -1,11 +1,10 @@
 <?php
   declare(strict_types=1);
   // page info
-  $pg_title = 'User Page';
-  $pg_class = 'user';
-  $pg_desc = 'Here is were sub user profile';
-  $pg_keywords = 'user, profile';
-  // $jumbotronText = 'Welcome there';
+  $pg_title = 'Confirmation';
+  $pg_class = 'confirmation';
+  $pg_desc = 'Confirm various actions';
+  $pg_keywords = 'success, confirma, deny, forbidden';
 
 	require_once 'classes/Constants.php';
 

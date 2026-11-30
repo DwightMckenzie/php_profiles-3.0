@@ -13,18 +13,31 @@
 		 * @param string $conn = database connection
 		 * @param string $username = current user username
 		 * 
-		 * 
+		 *  
 		 */
-		public static function userVariables($conn, $un) {			
-			$sql = "SELECT * FROM users
-            	WHERE username=:un";
+		// version 1 = shows all data in response, dose not limit
+		// public static function userVariables($conn, $un) {			
+		// 	$sql = "SELECT * FROM users
+    //         	WHERE username=:un";
+		// 	$query = $conn->prepare($sql);
+		// 	$query->bindValue(":un", $un);
+		// 	$query->execute();
+		// 	$sqlData = $query->fetch(PDO::FETCH_ASSOC);
+		// 	return $sqlData;
+		// }
+
+		// version 2 = need to reduce annd limit the response data 
+		public static function userVariables($conn, $un) {
+			$sql = "SELECT id, username, firstname, lastname, email, role,
+										avatar, jumbotron, entry_date
+							FROM users
+							WHERE username = :un
+							LIMIT 1";
 			$query = $conn->prepare($sql);
-			$query->bindValue(":un", $un);
+			$query->bindValue(':un', $un);
 			$query->execute();
 
-			$sqlData = $query->fetch(PDO::FETCH_ASSOC);
-
-			return $sqlData;
+			return $query->fetch(PDO::FETCH_ASSOC);
 		}
 
 		// /**

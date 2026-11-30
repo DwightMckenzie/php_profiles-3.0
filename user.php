@@ -161,6 +161,20 @@
     <?php endif; ?>
 </div>
 
+<!-- SECTION: posts -->
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+        <!-- existing profile section stays here -->
+        <?php
+            $me = (int) Session::get('user_id');
+            require_once "includes/my-posts.php";
+        ?>
+        <!-- existing footer / other sections stay here -->
+        </div>
+    </div>
+</div>
+
 <!-- Modals -->
 <div id="editUserModal" class="modal fade" role="dialog">
     <div class="modal-dialog">
@@ -244,6 +258,37 @@
         </div>
     </div>
 </div>
+
+<div id="newPostModal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form method="post" action="handlers/posts.php">
+                <input type="hidden" name="csrf" value="<?= e(Session::csrfToken()) ?>">
+                <input type="hidden" name="action" value="create">
+
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">New post</h4>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="newPostTitle">Title</label>
+                        <input type="text" class="form-control" id="newPostTitle" name="title" maxlength="150" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="newPostBody">Body</label>
+                        <textarea class="form-control" id="newPostBody" name="body" rows="5" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default btn-sm pull-left" data-dismiss="modal">Close</button>
+                    <button type="submit" class="btn btn-success btn-sm pull-right">Publish</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
 
 <?php require_once 'includes/footer.php'; ?>
 <script type="text/javascript" src="assets/js/editUser.js"></script>

@@ -4,8 +4,20 @@ $(document).ready(function() {
 	*/
     // brings up modal for updating fields
     $(document).on('click', 'button[data-role=editProf]', function() {
-        $('#updateProfModal').modal('toggle');
-        $('.updte-title').html('Upadate or Delete profile');
+			$('#updateProfModal').modal('toggle');
+			// $('.updte-title').html('Upadate or Delete profile');
+
+			// set the values in the form fields
+			$('#editUserFirstname').val($(userId).children('td[data-user=userFirstname]').text());
+			$('#editUserLastname').val($(userId).children('td[data-user=userLastname]').text());
+			$('#editUserEmail').val($(userId).children('td[data-user=userEmail]').text());
+			$('#editUserUsername').val($(userId).children('td[data-user=userUsername]').text());
+			$('#editUserRole').val($(userId).children('td[data-user=userRole]').text());
+			$('#editUserPin, #editUserPassword1, #editUserPassword2').val('');
+
+
+
+
     });
     
 	// sends the request to update changes in database
@@ -44,11 +56,11 @@ $(document).ready(function() {
     // });
     
 	// opens modal warning for deleting profile
-    $(document).on('click', 'button[data-role=deleteProf]', function() {
-        $('#deleteProfModal').modal('toggle');
-        $('.delete-title').html('WARNING!');
-        $('.delete-msg').html('<p>Are you sure you want to delete this profile. Once deleted this profile can not be recovered. If you wish to continue press "Delete". If you are unsure press "Close".</p>');
-    });
+    // $(document).on('click', 'button[data-role=deleteProf]', function() {
+		// 	$('#deleteProfModal').modal('toggle');
+		// 	$('.delete-title').html('WARNING!');
+		// 	$('.delete-msg').html('<p>Are you sure you want to delete this profile. Once deleted this profile can not be recovered. If you wish to continue press "Delete". If you are unsure press "Close".</p>');
+    // });
     
 	// Deletes the profile
     // $('#deleteProf').click(function(){
@@ -72,9 +84,9 @@ $(document).ready(function() {
     // });
     
 	// opens the add profile modal
-    $(document).on('click', 'button[data-role=addProf]', function(){
-        $('#addProfModal').modal('toggle');
-    });
+    // $(document).on('click', 'button[data-role=addProf]', function(){
+    //     $('#addProfModal').modal('toggle');
+    // });
     
 	// sends form values
     // $('#saveProf').click(function(){

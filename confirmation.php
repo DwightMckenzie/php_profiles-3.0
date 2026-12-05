@@ -54,7 +54,7 @@
               <circle cx="12" cy="19.5" r="1.9" fill="#fff"/>
             </svg>
           </div>
-          <h2 class="dialog-title">Sorry!</h2>
+          <h2 class="dialog-title">Attention!</h2>
           <p class="dialog-text">
             <?php echo Constants::$notice404; ?>
           </p>
@@ -71,7 +71,7 @@
               <circle cx="12" cy="19.5" r="1.9" fill="#fff"/>
             </svg>
           </div>
-          <h2 class="dialog-title">Sorry!</h2>
+          <h2 class="dialog-title">Attention!</h2>
           <p class="dialog-text">
             <?php echo Constants::$noticeNotLoggedIn; ?>
           </p>
@@ -88,7 +88,7 @@
               <circle cx="12" cy="19.5" r="1.9" fill="#fff"/>
             </svg>
           </div>
-          <h2 class="dialog-title">Sorry!</h2>
+          <h2 class="dialog-title">Attention!</h2>
           <p class="dialog-text">
             <?php echo Constants::$noticeUserRoleIssue; ?>
           </p>

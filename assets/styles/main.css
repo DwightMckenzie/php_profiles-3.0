@@ -119,7 +119,7 @@ User + Admin Dashboard
 	
 	.admin .user-information,
 	.user .user-information {
-		background-color: cadetblue;
+		/* background-color: cadetblue; */
 		margin-bottom: 25px;
 	}
 
@@ -148,15 +148,281 @@ User + Admin Dashboard
 	} */
 
 
+	.admin .content .navigation,
+	.user .content .navigation {
+		margin-bottom: 15px;
+	}
+
+	.content .panes .posts .heading h2 {
+		/* background-color: red; */
+		margin-top: 0px;
+		margin-bottom: 15px;
+	}
+
+
+
+
+/*
+    DEMO STYLE
+*/
+
+/* @import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"; */
+
+/* body {
+	font-family: 'Poppins', sans-serif;
+	background: #fafafa;
+}
+
+p {
+	font-family: 'Poppins', sans-serif;
+	font-size: 1.1em;
+	font-weight: 300;
+	line-height: 1.7em;
+	color: #999;
+}
+
+a,
+a:hover,
+a:focus {
+	text-decoration: none;
+	transition: all 0.3s;
+}
+
+.navbar {
+	padding: 15px 10px;
+	background: #fff;
+	border: none;
+	border-radius: 0;
+	margin-bottom: 40px;
+	box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-btn {
+	box-shadow: none;
+	outline: none !important;
+	border: none;
+}
+
+.line {
+	width: 100%;
+	height: 1px;
+	border-bottom: 1px dashed #ddd;
+	margin: 40px 0;
+} */
+
+
+/* ---------------------------------------------------
+SIDEBAR STYLE
+----------------------------------------------------- *
+
+.wrapper {
+	display: flex;
+	align-items: stretch;
+}
+
+#sidebar {
+	min-width: 250px;
+	max-width: 250px;
+	background: #1d2958;
+	color: #fff;
+	transition: all 0.3s;
+}
+
+#sidebar a,
+#sidebar a:hover,
+#sidebar a:focus {
+	color: inherit;
+}
+
+#sidebar.active {
+	margin-left: -250px;
+}
+
+#sidebar .sidebar-header {
+	padding: 20px;
+	background: #1d2958;
+}
+
+.sidebar-header h4 {
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+#sidebar ul.components {
+	padding: 20px 0;
+	border-bottom: 1px solid #47748b;
+}
+
+#sidebar ul p {
+	color: #fff;
+	padding: 10px;
+}
+
+#sidebar ul li a {
+	padding: 10px;
+	font-size: 1.1em;
+	display: block;
+}
+
+#sidebar ul li a:hover {
+	color: #7386D5;
+	background: #fff;
+}
+
+#sidebar ul li.active>a,
+a[aria-expanded="true"] {
+	color: #fff;
+	background: #6d7fcc;
+}
+
+a[data-toggle="collapse"] {
+	position: relative;
+}
+
+/* a[aria-expanded="false"]::before,
+a[aria-expanded="true"]::before {
+	content: '\e259';
+	display: block;
+	position: absolute;
+	right: 20px;
+	font-family: 'Glyphicons Halflings';
+	font-size: 0.6em;
+} *
+
+/* a[aria-expanded="true"]::before {
+	content: '\e260';
+} *
+
+ul ul a {
+	font-size: 0.9em !important;
+	padding-left: 30px !important;
+	background: #6d7fcc;
+}
+
+ul.CTAs {
+	padding: 20px;
+}
+
+ul.CTAs a {
+	text-align: center;
+	font-size: 0.9em !important;
+	display: block;
+	border-radius: 5px;
+	margin-bottom: 5px;
+}
+
+a.download {
+	background: #fff;
+	color: #7386D5;
+}
+
+a.article,
+a.article:hover {
+	background: #6d7fcc !important;
+	color: #fff !important;
+}
+
+
+/* ---------------------------------------------------
+    CONTENT STYLE
+----------------------------------------------------- *
+
+#content {
+	padding: 20px;
+	min-height: 100vh;
+	transition: all 0.3s;
+}
+
+/* #content p a {
+	color: ;
+} */
+
+
+/* ---------------------------------------------------
+    MEDIAQUERIES
+----------------------------------------------------- *
+
+@media (max-width: 768px) {
+	#sidebar {
+		margin-left: -250px;
+	}
+
+	#sidebar.active {
+		margin-left: 0;
+	}
+
+	#sidebarCollapse span {
+		display: none;
+	}
+}
+
+
+*/
+
+
+
+
+
+
+
+
+
+
+/* posts to the page */
+.articles .panel .panel-body details>summary {
+	font-size: 20px;
+	margin-bottom: 15px;
+
+}
+
+.articles .panel .panel-body details form.edit {
+	margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /*------------------------------------------------------------------------------
 Public - Profile
 ------------------------------------------------------------------------------*/
-	#header {
+	/* #header {
 		border: 1px solid #ddd;
 		margin-bottom: 20px;
+	} */
+
+	/* overrider the default */
+	.page-header {
+		padding-bottom: 0px;
+		margin: 0px;
+		border-bottom: 0px solid #eee;
 	}
+
+
+	.header .page-header {
+		padding: 15px;
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+
+
+
+
 
 	.navbar {
 		border-radius: 0;
@@ -171,7 +437,7 @@ Public - Profile
 
 	/* .navbar-header {} */
 
-	.navbar-brand {
+	/* .navbar-brand {
 		width: 160px;
 		height: 160px;
 		float: left;
@@ -189,11 +455,11 @@ Public - Profile
 		-moz-transition: all 0.3s ease-in-out;
 		-o-transition: all 0.3s ease-in-out;
 		transition: all 0.3s ease-in-out;
-	}
+	} */
 
 
 	/*  */
-	.site-name {
+	/* .site-name {
 		color: #fff;
 		font-size: 2.4em;
 		float: left;
@@ -242,7 +508,8 @@ Public - Profile
 		background-color: transparent !important;
 		background-image: none !important;
 		outline: 0;
-	}
+	}*/
+
 
 	.profile .profile-avatar {
 		width: 175px;
@@ -332,7 +599,7 @@ Confirmation
 
 
 /*------------------------------------------------------------------------------
-BS alerts
+BS alerts for the pages
 ------------------------------------------------------------------------------*/
 	.alert {
 		/* padding: 10px; */
@@ -355,8 +622,16 @@ Forms (static)
 ==============================================================================*/
 
 /*------------------------------------------------------------------------------
-BS alerts
+Login Panel
 ------------------------------------------------------------------------------*/
+	
+	.login .container>.row {
+		display: flex;
+		justify-content: center;
+	}
+
+
+
 	.panel-login {
 		border-color: #ccc;
 		-webkit-box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.2);
@@ -418,6 +693,7 @@ BS alerts
 		border-color: #ccc;
 	}
 
+	/* button */
 	.btn-login {
 		background-color: #59B2E0;
 		outline: none;
@@ -437,15 +713,10 @@ BS alerts
 		border-color: #53A3CD;
 	}
 
+	/* form  */
 	.forgot-password {
 		text-decoration: underline;
 		color: #888;
-	}
-
-	.forgot-password:hover,
-	.forgot-password:focus {
-		text-decoration: underline;
-		color: #666;
 	}
 
 	.btn-register {
@@ -467,7 +738,11 @@ BS alerts
 		border-color: #1CA347;
 	}
 
-
+	.forgot-password:hover,
+	.forgot-password:focus {
+		text-decoration: underline;
+		color: #666;
+	}
 
 
 
@@ -589,6 +864,7 @@ Desktop >= 1200
 
 }
 
+/* MIN  */
 @media screen and (max-width: 490px) {
 	.site-name {
 		color: #fff;
@@ -607,23 +883,3 @@ Desktop >= 1200
 		margin-left: 125px;
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* @import url(https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,400,700); */

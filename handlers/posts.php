@@ -72,6 +72,16 @@ switch ($action) {
 
     back(Constants::$postUpdated);
 
+  case 'delete':
+    if (!isOwner($conn, $postId, $me)) {
+      back(Constants::$notAllowed, 'error');
+    }
+
+    $stmt = $conn->prepare("DELETE FROM posts WHERE id = :id");
+    $stmt->execute([':id' => $postId]);
+
+    back(Constants::$postDeleted);
+
   case 'visibility':
     if (!isOwner($conn, $postId, $me)) {
       back(Constants::$notAllowed, 'error');
@@ -84,16 +94,6 @@ switch ($action) {
     $stmt->execute([':v' => $visible, ':id' => $postId]);
 
     back($visible ? Constants::$postShown : Constants::$postHidden);
-
-  case 'delete':
-    if (!isOwner($conn, $postId, $me)) {
-      back(Constants::$notAllowed, 'error');
-    }
-
-    $stmt = $conn->prepare("DELETE FROM posts WHERE id = :id");
-    $stmt->execute([':id' => $postId]);
-
-    back(Constants::$postDeleted);
 
   default:
     back(Constants::$unknownAction, 'error');

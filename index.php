@@ -12,10 +12,6 @@
 
   Session::isLoggedIn();
 
-
-
-
-
   // require_once 'includes/config.php';
   // require_once ('/login.php');
   // include ('session.php');
@@ -38,10 +34,8 @@
 ?>
 
 <div class="container">
-  <?php 
-  
+  <?php
     echo Session::sessionStatus();
-    
   ?> 
 
   <div class="page-header">

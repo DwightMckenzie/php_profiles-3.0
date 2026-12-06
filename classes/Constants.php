@@ -40,7 +40,14 @@
 		public static $postTitleLength     = "Post title must be 150 characters or fewer.";
 		public static $notAllowed          = "You are not allowed to do that.";
 		
-		
+		// post management
+		// public static $postCreated     = "Post published.";
+		public static $postUpdated     = "Post updated.";
+		// public static $postDeleted     = "Post deleted.";
+		public static $postShown       = "Post is now visible on your profile.";
+		public static $postHidden      = "Post is now hidden from your profile.";
+		// public static $postTitleLength = "Post title must be 150 characters or fewer.";
+		// public static $notAllowed      = "You are not allowed to do that.";
 		
 		
 		// public static function loginNotice() {
